@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 600px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: #6a11cb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #2575fc;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Product Registration Form</h2>
+
+    <!-- <form action="/saveform" method="GET"> -->
+        <form action="/saveform" method="POST">
+
+
+        
+        <div class="form-group">
+            <label>Product Name</label>
+            <input type="text" id="ProductName"  name="ProductName">
+        </div>
+
+        <div class="form-group">
+            <label>Product ID</label>
+            <input type="text" id="ProductID" name="ProductID" required>
+        </div>
+
+        <div class="form-group">
+            <label>Category</label>
+            <input type="text" id="Category" name="Category" required>
+            <select>
+                <option>Select Category</option>
+                <option>Electronics</option>
+                <option>Clothing</option>
+                <option>Furniture</option>
+                <option>Accessories</option>
+            </select>
+        </div>
+
+    
+        <div class="form-group">
+            <label>Brand Name</label>
+            <input type="text" id="BrandName" name="BrandName" required>
+        </div>
+
+    
+        <div class="form-group">
+            <label>Price</label>
+            <input type="number" id="Price" name="Price">
+        </div>
+
+        
+        <div class="form-group">
+            <label>Quantity</label>
+            <input type="number" id="Quantity" name="Quantity">
+        </div>
+  
+        <div class="form-group">
+            <label>Manufacture Date</label>
+            <input type="date" id="ManufactureDate" name="ManufactureDate">
+        </div>
+
+     
+        <div class="form-group">
+            <label>Expiry Date</label>
+            <input type="date" id="ExpiryDate" name="ExpiryDate">
+        </div>
+
+       
+        <div class="form-group">
+            <label>Supplier Name</label>
+            <input type="text" id="SupplierName" name="SupplierName">
+        </div>
+
+        
+        <div class="form-group">
+            <label>Supplier Contact</label>
+            <input type="tel" id="SupplierContact" name="SupplierContact">
+        </div>
+
+       
+        <div class="form-group">
+            <label>Warranty (Months)</label>
+            <input type="number" id="Warranty" name="Warranty">
+        </div>
+
+        
+        <div class="form-group">
+            <label>Product Weight (kg)</label>
+            <input type="number" step="0.01" id="ProductWeight" name="ProductWeight"> 
+        </div>
+
+  
+        <div class="form-group">
+            <label>Color</label>
+            <input type="text" id="Color" name="Color">
+        </div>
+
+        
+        <div class="form-group">
+            <label>Product Description</label>
+            <input type="text" id="description" name="description">
+            <textarea rows="3"></textarea>
+        </div>
+
+        
+
+        <button type="submit" class="btn">Register Product</button>
+
+    </form>
+</div>
+
+</body>
+</html>
